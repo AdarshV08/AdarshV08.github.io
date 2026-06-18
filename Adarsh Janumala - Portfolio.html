@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adarsh Janumala — Data &amp; BI Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <template id="__bundler_thumbnail">
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <rect width="100" height="100" fill="#0a0a0a" />
+      <text x="50" y="46" font-family="Helvetica, Arial" font-size="34" font-weight="700" fill="#f4f4f3" text-anchor="middle">AJ</text>
+      <rect x="34" y="58" width="32" height="3" rx="1.5" fill="#14b8c4" />
+    </svg>
+  </template>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="brand" id="brand">Adarsh Janumala</a>
+    <nav class="nav-links" id="nav-links"></nav>
+    <div style="display:flex; align-items:center; gap:22px;">
+      <div class="lang">
+        <button data-l="en" class="active">EN</button>
+        <span>/</span>
+        <button data-l="fr">FR</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">Menu</button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" data-cursor="View">
+    <image-slot id="hero-photo" class="hero-photo" src="assets/hero-bg.png" shape="rect" placeholder="Drop your portrait"></image-slot>
+    <div class="hero-overlay"></div>
+    <div class="wrap hero-content">
+      <h1 class="display hero-name">
+        <span class="ln">Adarsh</span>
+        <span class="ln">Janumala</span>
+      </h1>
+    </div>
+    <div class="wrap hero-foot">
+      <div class="hero-loc" id="hero-loc">BASED IN PARIS, FRANCE · OPEN TO ALTERNANCE FROM SEPT 2026<br>OPEN TO FULL TIME OPPORTUNITIES</div>
+      <div class="hero-role" id="hero-role"></div>
+    </div>
+    <div class="scroll-cue">
+      <span id="scroll-cue-txt">Scroll</span>
+      <span class="bar"></span>
+    </div>
+  </section>
+
+  <!-- ============ INTRO ============ -->
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="kicker" id="intro-kicker"></div>
+      <div class="intro-grid">
+        <h2 class="intro-big reveal" id="intro-big"></h2>
+        <div class="intro-copy reveal" id="intro-copy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="kicker" id="svc-kicker"></div>
+        <h2 class="section-title" id="svc-title"></h2>
+        <p class="lead reveal" id="svc-lead" style="margin-top:28px"></p>
+      </div>
+      <div class="svc" id="svc-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="kicker" id="exp-kicker"></div>
+        <h2 class="section-title" id="exp-title"></h2>
+      </div>
+      <div class="exp-list" id="exp-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="kicker" id="proj-kicker"></div>
+        <h2 class="section-title" id="proj-title"></h2>
+        <p class="lead reveal" id="proj-lead" style="margin-top:28px"></p>
+      </div>
+      <div class="proj-grid" id="proj-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="kicker" id="skills-kicker"></div>
+        <h2 class="section-title" id="skills-title"></h2>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="kicker" id="about-kicker"></div>
+      <h2 class="section-title reveal" id="about-title" style="margin:24px 0 clamp(40px,6vw,80px)"></h2>
+      <div class="about-grid">
+        <div class="reveal">
+          <image-slot id="about-photo" class="about-photo" src="assets/about-dataportrait.png" shape="rounded" radius="18"></image-slot>
+          <div class="about-photo-cap" id="about-photo-cap"></div>
+        </div>
+        <div class="facts reveal" id="facts"></div>
+      </div>
+      <div class="about-bio" id="about-bio"></div>
+    </div>
+  </section>
+
+  <!-- ============ PRINCIPLES ============ -->
+  <section class="block" id="principles">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="kicker" id="prin-kicker"></div>
+        <h2 class="section-title" id="prin-title"></h2>
+      </div>
+      <div class="prin-grid" id="prin-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ LOOKING FOR ============ -->
+  <section class="block" id="looking">
+    <div class="wrap">
+      <div class="block-head">
+        <div class="kicker" id="lf-kicker"></div>
+        <h2 class="section-title" id="lf-title"></h2>
+      </div>
+      <div id="lf-rows"></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="wrap" style="width:100%; display:flex; flex-direction:column; flex:1;">
+      <div class="kicker" id="contact-kicker"></div>
+      <h2 class="display contact-big" id="contact-big"></h2>
+      <div class="contact-links" id="contact-links"></div>
+      <a class="cta-cv" id="cv-btn" href="assets/Adarsh_Janumala_CV.pdf" download>
+        <span class="lbl">Download CV</span><span class="arr">↗</span>
+      </a>
+      <footer class="foot">
+        <div class="l">
+          <a href="https://www.linkedin.com/in/adarshvardhanj/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/adarshv08" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:janumalaadarshvardhan@gmail.com">Email</a>
+        </div>
+        <div>© 2026 Adarsh Janumala · Paris, France</div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="content.js"></script>
+  <script src="render.js"></script>
+  <script src="image-slot.js"></script>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="app-tweaks.jsx"></script>
+</body>
+</html>
